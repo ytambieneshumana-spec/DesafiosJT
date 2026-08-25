@@ -1,0 +1,6 @@
+{
+  "name": "EIS UNL - Desafíos C++ Técnico en Programación",
+  "description": "Plataforma interactiva con desafíos de lógica y C++ para las Jornadas de Promoción de la Especialidad Técnico en Programación de la Escuela Industrial Superior (UNL).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
